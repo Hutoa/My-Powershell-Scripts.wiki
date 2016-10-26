@@ -1,0 +1,1 @@
+DSC is Desired State Config and is Microsofts version of descriptive script language.  I use it for building VMs.
